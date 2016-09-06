@@ -94,36 +94,16 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 }
 ```
 
-3. Add a new item to a collection
+3. Add a new member to a collection
 
 ```
 curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" -d "{
-  \"pid\": \"urn:cts:latinLit:phi0003\",
-  \"capabilities\": {
-    \"isOrdered\": false,
-    \"supportsRoles\": false,
-    \"membershipIsMutable\": true,
-    \"metadataIsMutable\": true,
-    \"maxDepth\": 0
-  },
-  \"properties\": {
-    \"ownership\": {
-      \"owner\": [
-        \"Perseus Digital Library\"
-      ]
-    },
-    \"license\": \"https://creativecommons.org/licenses/by-sa/3.0/\",
-\"model\": \"HANDLE_FOR_COLLECTION_MODELTYPE\",
-    \"hasAccessRestrictions\": false,
-    \"memberOf\": [],
-    \"siblings\": {
-      \"next\": {},
-      \"previous\": {}
-    },
-    \"descriptionOntology\": \"http://homermultitext.org/rdfvocab/textgroup\"
-  },
-  \"description\": {}
-}" "https://api.example.org/v1/collections"
+  \"id\": \"urn:cts:latinLit:phi0003\",
+  \"location\": \"http://cts.perseids.org/api/cts/urn:cts:latinLit:phi0003\",
+  \"datatype\": \"http://homermultitext.org/rdfvocab/textgroup\",
+  \"model\": \"HANDLE_FOR_COLLECTION_MODELTYPE\",
+  \"mappings\": { }
+}" "https://api.example.org/v1/collections/urn%3Acts%3AlatinLit/members"
 ```
 
 ```
