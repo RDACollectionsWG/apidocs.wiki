@@ -205,6 +205,6 @@ curl -X DELETE --header "Accept: application/json" "https://api.example.org/v1/c
 ```
 
 ```
-204 CREATED
+204 No Content
 ```
 
