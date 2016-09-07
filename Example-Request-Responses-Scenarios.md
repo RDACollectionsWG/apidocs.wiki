@@ -10,7 +10,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
       "pid": "20.5000.999/perseus.grctb",
       "capabilities": {
         "isOrdered": true,
-        "supportsRoles": true,
+        "supportsRoles": false,
         "membershipIsMutable": true,
         "metadataIsMutable": true,
         "maxDepth": 0
@@ -22,7 +22,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
           ]
         },
         "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "model": "20.5000.111/a2d1cdae060d561e877f",
+        "model": "20.5000.111/idfororderedcollectionmodeltype",
         "hasAccessRestrictions": false,
         "memberOf": [],
         "siblings": {
@@ -40,7 +40,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
       "pid": "20.5000.999/perseus.lattb",
       "capabilities": {
         "isOrdered": true,
-        "supportsRoles": true,
+        "supportsRoles": false,
         "membershipIsMutable": true,
         "metadataIsMutable": true,
         "maxDepth": 0
@@ -52,7 +52,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
           ]
         },
         "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "model": "20.5000.111/a2d1cdae060d561e877f",
+        "model": "20.5000.111/idfororderedcollectionmodeltype",
         "hasAccessRestrictions": false,
         "memberOf": [],
         "siblings": {
@@ -83,16 +83,16 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
     {
       "id": "urn:cite:perseus:lattb.1.1",
       "location": "http://data.perseus.org/collections/cite/lattb/1.1.xml",
-      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
-      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "datatype": "20.5000.111/idfortreebankdatatype",
+      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
         "index": 1
     }
     {
       "id": "urn:cite:perseus:lattb.2.1",
       "location": "http://data.perseus.org/collections/cite/lattb/2.1.xml",
-      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
-      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "datatype": "20.5000.111/idfortreebankdatatype",
+      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
         "index": 2
       }
@@ -117,16 +117,16 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
     {
       "id": "urn:cite:perseus:lattb.1001.1",
       "location": "http://data.perseus.org/collections/cite/lattb/1000.1.xml",
-      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
-      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "datatype": "20.5000.111/idfortreebankdatatype",
+      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
         "index": 1001
     }
     {
       "id": "urn:cite:perseus:lattb.1002.1",
       "location": "http://data.perseus.org/collections/cite/lattb/1002.1.xml",
-      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
-      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "datatype": "20.5000.111/idfortreebankdatatype",
+      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
         "index": 1002
       }
@@ -145,8 +145,8 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" -d "{
   \"id\": \"urn:cite:perseus:lattb.5000.1\",
   \"location\": \"http://data.perseus.org/collections/cite/lattb/1002.1.xml\",
-  \"datatype\": \"http://data.perseus.org/rdfvocab/aldt\",
-  \"model\": \"20.5000.111/a2d1cdae060d561zzzzz\",
+  \"datatype\": \"20.5000.111/idfortreebankdatatype\",
+  \"model\": \"20.5000.111/idforcitecollectionitemmodeltype\",
 }" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members"
 ```
 
