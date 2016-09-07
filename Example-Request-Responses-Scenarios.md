@@ -198,3 +198,13 @@ curl -X POST --header "Content-Type: application/json" --header "Accept: applica
 201 CREATED
 ```
 
+## Delete a member of a collection
+
+```
+curl -X DELETE --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999%2Fperseus.lattb/members/urn%3Acite%3Aperseus%3Alattb.5000.1"
+```
+
+```
+204 CREATED
+```
+
