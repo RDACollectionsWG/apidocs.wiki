@@ -1,4 +1,4 @@
-1. Get all collections:
+## Get all collections:
 ```
 curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections
 ```
@@ -71,7 +71,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
   "prev_cursor": ""
 }
 ```
-2. Get the members of one of the returned collections
+## Get the members of one of the returned collections
 
 ```
 curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members"
@@ -105,7 +105,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 }
 ```
 
-2. Use a cursor to iterate a large result set
+## Use a cursor to iterate a large result set
 
 ```
 curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members?cursor=81fa6440-8ba2-4574-814f-e6fc5cec14be"
@@ -139,7 +139,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 }
 ```
 
-4. Add a new member data object to a collection
+## Add a new member data object to a collection
 
 ```
 curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" -d "{
