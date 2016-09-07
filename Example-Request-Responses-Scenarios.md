@@ -1,16 +1,16 @@
-1. Get all collections which adhere to a specific model type, and containing a specific datatype:
+1. Get all collections:
 ```
-curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections?filter_by_modeltype=HANDLE_FOR_COLLECTION_MODELTYPE&filter_by_datatype=HANDLE_FOR_DATATYPE"
+curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections
 ```
 
 ```
 {
   "contents": [
     {
-      "pid": "urn:cts:latinLit",
+      "pid": "20.5000.999/perseus.grctb",
       "capabilities": {
         "isOrdered": false,
-        "supportsRoles": false,
+        "supportsRoles": true,
         "membershipIsMutable": true,
         "metadataIsMutable": true,
         "maxDepth": 0
@@ -22,19 +22,20 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
           ]
         },
         "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "model": "HANDLE_FOR_COLLECTION_MODELTYPE",
+        "model": "20.5000.111/a2d1cdae060d561e877f",
         "hasAccessRestrictions": false,
         "memberOf": [],
         "siblings": {
           "next": {},
           "previous": {}
         },
-        "descriptionOntology": "http://homermultitext.org/rdfvocab/cts"
+        "descriptionOntology": "http://data.perseus.org/rdfvocab/CiteCollection"
       },
-      "description": {}
+      "description": {
+}
     },
    {
-      "pid": "urn:cts:greekLit",
+      "pid": "20000.",
       "capabilities": {
         "isOrdered": false,
         "supportsRoles": false,
