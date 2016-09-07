@@ -9,7 +9,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
     {
       "pid": "20.5000.999/perseus.grctb",
       "capabilities": {
-        "isOrdered": false,
+        "isOrdered": true,
         "supportsRoles": true,
         "membershipIsMutable": true,
         "metadataIsMutable": true,
@@ -29,16 +29,18 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
           "next": {},
           "previous": {}
         },
-        "descriptionOntology": "http://data.perseus.org/rdfvocab/CiteCollection"
+        "descriptionOntology": "http://www.homermultitext.org/cite/rdf/"
       },
       "description": {
-}
+        "http://www.homermultitext.org/cite/rdf/orderedBy": "urn",
+        "http://www.homermultitext.org/cite/rdf/description": "Collection of Greek Treebank Data"
+      }
     },
    {
-      "pid": "20000.",
+      "pid": "20.5000.999/perseus.lattb",
       "capabilities": {
-        "isOrdered": false,
-        "supportsRoles": false,
+        "isOrdered": true,
+        "supportsRoles": true,
         "membershipIsMutable": true,
         "metadataIsMutable": true,
         "maxDepth": 0
@@ -50,17 +52,20 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
           ]
         },
         "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "model": "HANDLE_FOR_MODELTYPE",
+        "model": "20.5000.111/a2d1cdae060d561e877f",
         "hasAccessRestrictions": false,
         "memberOf": [],
         "siblings": {
           "next": {},
           "previous": {}
         },
-        "descriptionOntology": "http://homermultitext.org/rdfvocab/cts"
+        "descriptionOntology": "http://www.homermultitext.org/cite/rdf/"
       },
-      "description": {}
-    }
+      "description": {
+        "http://www.homermultitext.org/cite/rdf/orderedBy": "urn",
+        "http://www.homermultitext.org/cite/rdf/description": "Collection of Latin Treebank Data"
+      }
+    },
   ],
   "next_cursor": "",
   "prev_cursor": ""
@@ -69,42 +74,80 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 2. Get the members of one of the returned collections
 
 ```
-curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/urn%3Acts%3AlatinLit/members"
+curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members"
 ```
 
 ```
 {
   "contents": [
     {
-      "id": "urn:cts:latinLit:phi0001",
-      "location": "http://cts.perseids.org/api/cts/urn:cts:latinLit:phi0001",
-      "datatype": "http://homermultitext.org/rdfvocab/textgroup",
-      "model": "HANDLE_FOR_COLLECTION_MODELTYPE",
-      "mappings": {}
-    },
-    { 
-      "id": "urn:cts:latinLit:phi0002",
-      "location": "http://cts.perseids.org/api/cts/urn:cts:latinLit:phi0002",
-      "datatype": "http://homermultitext.org/rdfvocab/textgroup",
-      "model": "HANDLE_FOR_COLLECTION_MODELTYPE",
-      "mappings": {}
+      "id": "urn:cite:perseus:lattb.1.1",
+      "location": "http://data.perseus.org/collections/cite/lattb/1.1.xml",
+      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
+      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "mappings": {
+        "index": 1
     }
+    {
+      "id": "urn:cite:perseus:lattb.2.1",
+      "location": "http://data.perseus.org/collections/cite/lattb/2.1.xml",
+      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
+      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "mappings": {
+        "index": 2
+      }
+    },
+    ....
+    
   ],
   "next_cursor": "81fa6440-8ba2-4574-814f-e6fc5cec14be",
   "prev_cursor": ""
 }
 ```
 
-3. Add a new member to a collection
+2. Use a cursor to iterate a large result set
+
+```
+curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members?cursor=81fa6440-8ba2-4574-814f-e6fc5cec14be"
+```
+
+```
+{
+  "contents": [
+    {
+      "id": "urn:cite:perseus:lattb.1001.1",
+      "location": "http://data.perseus.org/collections/cite/lattb/1000.1.xml",
+      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
+      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "mappings": {
+        "index": 1001
+    }
+    {
+      "id": "urn:cite:perseus:lattb.1002.1",
+      "location": "http://data.perseus.org/collections/cite/lattb/1002.1.xml",
+      "datatype": "20.5000.111/a2d1cdae060d561zzzzz",
+      "model": "http://data.perseus.org/rdfvocab/aldt",
+      "mappings": {
+        "index": 1002
+      }
+    },
+    ....
+    
+  ],
+  "next_cursor": "",
+  "prev_cursor": "81fa6440-8ba2-4574-814f-e6fc5cec14be"
+}
+```
+
+4. Add a new member data object to a collection
 
 ```
 curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" -d "{
-  \"id\": \"urn:cts:latinLit:phi0003\",
-  \"location\": \"http://cts.perseids.org/api/cts/urn:cts:latinLit:phi0003\",
-  \"datatype\": \"http://homermultitext.org/rdfvocab/textgroup\",
-  \"model\": \"HANDLE_FOR_COLLECTION_MODELTYPE\",
-  \"mappings\": { }
-}" "https://api.example.org/v1/collections/urn%3Acts%3AlatinLit/members"
+  \"id\": \"urn:cite:perseus:lattb.5000.1\",
+  \"location\": \"http://data.perseus.org/collections/cite/lattb/1002.1.xml\",
+  \"datatype\": \"http://data.perseus.org/rdfvocab/aldt\",
+  \"model\": \"20.5000.111/a2d1cdae060d561zzzzz\",
+}" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members"
 ```
 
 ```
