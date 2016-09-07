@@ -139,6 +139,47 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 }
 ```
 
+## Add a new collection
+
+```
+curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" -d "{
+  \"pid\": \"20.5000.999/perseus.aratb\",
+  \"capabilities\": {
+    \"isOrdered\": true,
+    \"supportsRoles\": false,
+    \"membershipIsMutable\": true,
+    \"metadataIsMutable\": true,
+    \"maxDepth\": 0
+  },
+  \"properties\": {
+    \"ownership\": {
+      \"owner\": [
+        \"Perseus Digital Library\"
+      ]
+    },
+    \"license\": \"https://creativecommons.org/licenses/by-sa/3.0/\",
+    \"model\": \"20.5000.111/idfororderedcollectionmodeltype\",
+    \"hasAccessRestrictions\": false,
+    \"memberOf\": [
+      {}
+    ],
+    \"siblings\": {
+      \"next\": {},
+      \"previous\": {}
+    },
+    \"descriptionOntology\": \"http://www.homermultitext.org/cite/rdf/\"
+  },
+ \"description\": {
+        \"http://www.homermultitext.org/cite/rdf/orderedBy\": \"urn\",
+        \"http://www.homermultitext.org/cite/rdf/description\": \"Collection of Arabic Treebank Data\"
+      }
+}" "https://api.example.org/v1/collections"
+```
+
+```
+201 CREATED
+```
+
 ## Add a new member data object to a collection
 
 ```
