@@ -74,7 +74,7 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
 ## Get the members of one of the returned collections
 
 ```
-curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members"
+curl -X GET --header "Accept: application/json" "https://api.example.org/v1/collections/20.5000.999%2Fperseus.lattb/members"
 ```
 
 ```
@@ -84,17 +84,17 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
       "id": "urn:cite:perseus:lattb.1.1",
       "location": "http://data.perseus.org/collections/cite/lattb/1.1.xml",
       "datatype": "20.5000.111/idfortreebankdatatype",
-      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
-        "index": 1
+        "index": 1,
+        "model": "20.5000.111/idforcitecollectionitemmodeltype"
     }
     {
       "id": "urn:cite:perseus:lattb.2.1",
       "location": "http://data.perseus.org/collections/cite/lattb/2.1.xml",
       "datatype": "20.5000.111/idfortreebankdatatype",
-      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
-        "index": 2
+        "index": 2,
+        "model": "20.5000.111/idforcitecollectionitemmodeltype"
       }
     },
     ....
@@ -118,17 +118,17 @@ curl -X GET --header "Accept: application/json" "https://api.example.org/v1/coll
       "id": "urn:cite:perseus:lattb.1001.1",
       "location": "http://data.perseus.org/collections/cite/lattb/1000.1.xml",
       "datatype": "20.5000.111/idfortreebankdatatype",
-      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
-        "index": 1001
+        "index": 1001,
+        "model": "20.5000.111/idforcitecollectionitemmodeltype"
     }
     {
       "id": "urn:cite:perseus:lattb.1002.1",
       "location": "http://data.perseus.org/collections/cite/lattb/1002.1.xml",
       "datatype": "20.5000.111/idfortreebankdatatype",
-      "model": "20.5000.111/idforcitecollectionitemmodeltype",
       "mappings": {
-        "index": 1002
+        "index": 1002,
+        "model": "20.5000.111/idforcitecollectionitemmodeltype"
       }
     },
     ....
@@ -187,7 +187,10 @@ curl -X POST --header "Content-Type: application/json" --header "Accept: applica
   \"id\": \"urn:cite:perseus:lattb.5000.1\",
   \"location\": \"http://data.perseus.org/collections/cite/lattb/1002.1.xml\",
   \"datatype\": \"20.5000.111/idfortreebankdatatype\",
-  \"model\": \"20.5000.111/idforcitecollectionitemmodeltype\",
+  \"mappings\": {
+    \"model\": \"20.5000.111/idforcitecollectionitemmodeltype\"
+  }
+  
 }" "https://api.example.org/v1/collections/20.5000.999/perseus.lattb/members"
 ```
 
