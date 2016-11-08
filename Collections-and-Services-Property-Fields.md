@@ -6,7 +6,7 @@
  * asynchronousActions (boolean)
  * ruleBasedGeneration (boolean)
  * maxExpansionDepth (integer, 0 means not at all, -1 means infinitely)
- * *providesVersioning*
+ * *providesVersioning*(boolean, will be false, we won't define what the implication is for the api)
  * *hasItemStore*
  	* *local/remote*
  	* *for \<types\>*
