@@ -4,7 +4,7 @@
  * enforcesAccess (boolean)
  * supportsPagination (boolean)
  * asynchronousActions (boolean)
- * rulesBasedGeneration (boolean)
+ * ruleBasedGeneration (boolean)
  * maxExpansionDepth (integer, 0 means not at all, -1 means infinitely)
  * *providesVersioning*
  * *allowsRecursiveness*
