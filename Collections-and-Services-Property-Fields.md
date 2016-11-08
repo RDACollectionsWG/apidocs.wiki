@@ -7,9 +7,6 @@
  * ruleBasedGeneration (boolean)
  * maxExpansionDepth (integer, 0 means not at all, -1 means infinitely)
  * *providesVersioning*
- * *allowsRecursiveness*
- 	* *local/remote*
-        * BMA QUESTION: can we merge this with maxExpansionDepth?
  * *hasItemStore*
  	* *local/remote*
  	* *for \<types\>*
