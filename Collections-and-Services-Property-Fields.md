@@ -1,6 +1,6 @@
 #### Service features
  * providesCollectionPids (boolean)
- * collectionPidProviderType (string)
+ * collectionPidProviderType (controlled vocabulary)
  * enforcesAccess (boolean)
  * supportsPagination (boolean)
  * asynchronousActions (boolean)
@@ -15,9 +15,9 @@
  * supportedModelTypes (string array - list of supported model types)
  
 #### Collection properties
- * ownership (string - controlled vocab)
- * license (string - controlled vocab)
- * modelType (string - controlled vocab)
+ * ownership (controlled vocab)
+ * license (controlled vocab)
+ * modelType (controlled vocab)
  * hasAccessRestrictions (boolean)
  * memberOf (uri)
  * descriptionOntology (uri)
