@@ -1,4 +1,5 @@
 #### Service features
+ * providesCollectionPids (boolean)
  * pidProviderType (string)
  * enforcesAccess (boolean)
  * supportsPagination (boolean)
