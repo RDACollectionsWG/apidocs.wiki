@@ -46,6 +46,7 @@
 * *dateAdded*
 
 
+### Possible Future Extension Points
 #### Service Features
 * providesMemberPids
 * memberPidProviderType
