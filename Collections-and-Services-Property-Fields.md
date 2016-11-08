@@ -12,6 +12,7 @@
  	* *intersection*
  	* *union*
  	* *flatten*
+ * supportedModelTypes (string array - list of supported model types)
  
 #### Collection properties
  * ownership (string)
