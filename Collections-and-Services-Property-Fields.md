@@ -1,6 +1,6 @@
 #### Service features
  * providesCollectionPids (boolean)
- * pidProviderType (string)
+ * collectionPidProviderType (string)
  * enforcesAccess (boolean)
  * supportsPagination (boolean)
  * synchronousActions (boolean)
