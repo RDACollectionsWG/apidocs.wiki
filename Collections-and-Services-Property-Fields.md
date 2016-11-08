@@ -15,9 +15,9 @@
  * supportedModelTypes (string array - list of supported model types)
  
 #### Collection properties
- * ownership (string)
- * license (uri)
- * modelType (uri)
+ * ownership (string - controlled vocab)
+ * license (string - controlled vocab)
+ * modelType (string - controlled vocab)
  * hasAccessRestrictions (boolean)
  * memberOf (uri)
  * descriptionOntology (uri)
