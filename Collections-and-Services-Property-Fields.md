@@ -3,7 +3,7 @@
  * collectionPidProviderType (string)
  * enforcesAccess (boolean)
  * supportsPagination (boolean)
- * synchronousActions (boolean)
+ * asynchronousActions (boolean)
  * rulesBasedGeneration (boolean)
  * maxExpansionDepth (integer, 0 means not at all, -1 means infinitely)
  * *providesVersioning*
