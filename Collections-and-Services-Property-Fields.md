@@ -19,7 +19,7 @@
  * license (controlled vocab)
  * modelType (controlled vocab)
  * hasAccessRestrictions (boolean)
- * memberOf (uri)
+ * memberOf (list of ids)
  * descriptionOntology (uri)
 
 #### Collection capabilities
