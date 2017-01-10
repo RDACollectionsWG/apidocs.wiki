@@ -25,7 +25,9 @@
 #### Collection capabilities
  * isOrdered
 	* *w/ Random access or append/prepend*
+        * *order vs. sorting - order is sequence of addition of members*
  * supportsRoles
+        * *Boolean, enum, vocabulary, pointer?*
  * membershipIsMutable
  * metaDataIsMutable
  * maxDepth
