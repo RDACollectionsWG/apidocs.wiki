@@ -30,6 +30,7 @@
 	* *Boolean, enum, vocabulary, pointer?*
  * membershipIsMutable
  * metaDataIsMutable
+	* *Boolean or list of mutable properties? Start out w/ boolean*
  * maxDepth
 	* *implies recursiveness*
 	* *flag for full recursiveness*
