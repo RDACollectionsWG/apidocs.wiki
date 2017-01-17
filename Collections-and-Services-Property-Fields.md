@@ -38,6 +38,7 @@
  * *isHomogenous*
 	* *withType*
  * *maxLength*
+ * *appendsToEnd*
 	
 #### Item mapping functions
 * role
